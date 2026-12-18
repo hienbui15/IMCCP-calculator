@@ -10,17 +10,32 @@ Correction to Bottai et al, RMD Open. 2017 Nov 14;3(2):e000507. doi: 10.1136/rmd
 
 # Criteria - Please prepare your data accordingly
 Age group: 0-17 | 18-39 | 40+
+
 Criteria_1 (0/1) Objective symmetric weakness, usually progressive, of the proximal upper extremities 
+
 Criteria_2 (0/1) Objective symmetric weakness, usually progressive, of the proximal lower extremities
+
 Criteria_3 (0/1) Neck flexors are relatively weaker than neck extensors
+
 Criteria_4 (0/1) In the legs proximal muscles are relatively weaker than distal muscles
+
 Criteria_5 (0/1) Heliotrope rash
+
 Criteria_6 (0/1) Gottron's papules
+
 Criteria_7 (0/1) Gottron's sign
+
 Criteria_8 (0/1) Dysphagia or esophageal dysmotility
+
 Criteria_9 (0/1) Anti-Jo-1 (anti-Histidyl-tRNA synthetase) autoantibody positivity
-Criteria_10 (0/1) Elevated serum levels of creatine kinase (CK) or lactate dehydrogenase (LDH) or aspartate aminotransferase (ASAT/AST/SGOT) or alanine aminotransferase (ALAT/ALT/SGPT)
+
+Criteria_10 (0/1) Elevated serum levels of creatine kinase (CK) or lactate dehydrogenase (LDH) or aspartate aminotransferase 
+(ASAT/AST/SGOT) or alanine aminotransferase (ALAT/ALT/SGPT)
+
 Criteria_11 (0/1) Endomysial infiltration of mononuclear cells surrounding, but not invading, myofibers
+
 Criteria_12 (0/1) Perimysial and/or perivascular infiltration of mononuclear cells
+
 Criteria_13 (0/1) Perifascicular atrophy
+
 Criteria_14 (0/1) Rimmed vacuoles
