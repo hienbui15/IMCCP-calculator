@@ -2,7 +2,8 @@
 This is the R script for calculating International Myositis Classification Criteria Project (IMCCP) score for patients with Idiopathic Inflammatory Myopathies (IIM), based on the 2017 EULAR/ACR classification criteria.
 
 # The International Myositis Classification Criteria Project
-The EULAR/ACR classification criteria for idiopathic inflammatory myopathies (IIM) were developed within the International Myositis Classification Criteria Project, an international collaboration with experts from adult and pediatric rheumatology, neurology, dermatology, epidemiology, and biostatistics, established in 2004, that followed the European League Against Rheumatism (EULAR) and American College of Rheumatology (ACR) recommendations for development of classification criteria from that time or published soon thereafter. Click here for a brief summary.
+The EULAR/ACR classification criteria for idiopathic inflammatory myopathies (IIM) were developed within the International Myositis Classification Criteria Project, an international collaboration with experts from adult and pediatric rheumatology, neurology, dermatology, epidemiology, and biostatistics, established in 2004, that followed the European League Against Rheumatism (EULAR) and American College of Rheumatology (ACR) recommendations for development of classification criteria from that time or published soon thereafter. Click the link below for a brief summary.
+https://www.imm.ki.se/biostatistics/calculators/iim/IMCCP_Webcalculator_Background.pdf
 
 # References
 Correction to Lundberg et al, Ann Rheum Dis. 2017 Dec;76(12):1955-1964. doi: 10.1136/annrheumdis-2017-211468
