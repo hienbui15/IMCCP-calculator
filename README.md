@@ -6,8 +6,8 @@ The EULAR/ACR classification criteria for idiopathic inflammatory myopathies (II
 https://www.imm.ki.se/biostatistics/calculators/iim/IMCCP_Webcalculator_Background.pdf
 
 # References
-Correction to Lundberg et al, Ann Rheum Dis. 2017 Dec;76(12):1955-1964. doi: 10.1136/annrheumdis-2017-211468
-Correction to Bottai et al, RMD Open. 2017 Nov 14;3(2):e000507. doi: 10.1136/rmdopen-2017-000507
+Correction to Lundberg et al, Ann Rheum Dis. 2017 Dec;76(12):1955-1964. (https://doi.org/10.1136/annrheumdis-2017-211468)
+Correction to Bottai et al, RMD Open. 2017 Nov 14;3(2):e000507. (https://doi.org/10.1136/rmdopen-2017-000507)
 
 # Criteria - Please prepare your data accordingly
 Age group: 0-17 | 18-39 | 40+
